@@ -1,0 +1,7 @@
+bullet-hell
+html5
+rpg
+turn-based
+browser-game
+html5-canvas
+javascript

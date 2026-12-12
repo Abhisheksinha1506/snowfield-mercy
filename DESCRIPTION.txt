@@ -1,0 +1,1 @@
+Turn-based RPG with bullet-pattern battles in a snowy field. Fight, talk or show mercy.
