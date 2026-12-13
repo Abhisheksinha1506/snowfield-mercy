@@ -1,6 +1,19 @@
 (() => {
   const cv = document.getElementById('game');
-  cv.width = 960; cv.height = 540;
+  const LW = 960, LH = 540;
+  function fit() {
+    const d = Math.min(2, window.devicePixelRatio || 1);
+    const s = Math.min(window.innerWidth / LW, window.innerHeight / LH);
+    const w = Math.round(LW * s), h = Math.round(LH * s);
+    cv.width = Math.round(w * d); cv.height = Math.round(h * d);
+    cv.style.width = w + 'px'; cv.style.height = h + 'px';
+    cv.style.position = 'fixed';
+    cv.style.left = Math.round((window.innerWidth - w) / 2) + 'px';
+    cv.style.top = Math.round((window.innerHeight - h) / 2) + 'px';
+    cv._dpr = d * (w / LW);
+  }
+  fit();
+  addEventListener('resize', fit);
   const ctx = cv.getContext('2d');
   let s = UNP_SIM.newGame();
   const keys = {};
