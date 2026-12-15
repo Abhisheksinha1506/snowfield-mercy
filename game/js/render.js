@@ -1,5 +1,5 @@
 // Snowfield Mercy — canvas renderer.
-// Snowy overworld + Undertale-style battle: layered winter field,
+// Snowy overworld + turn-based battle: layered winter field,
 // pine forest, encounter beacons, and a battle screen with detailed
 // enemy art (Nihilist Puff, Snow Fawn, SNOW STAG), glowing bullet
 // patterns, soul box and styled menus. Same draw(s, cv) API.
