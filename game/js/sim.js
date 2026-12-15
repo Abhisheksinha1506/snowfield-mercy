@@ -199,7 +199,7 @@ const UNP_SIM = (() => {
     else { s.spared.push(b.enemyKey); s.msg = 'You spared ' + ed.name + '.'; }
     s.msgT = 3;
     s.scene = 'dialog';
-    s.dialog = { lines: (result === 'kill' ? '✦ Victory! ' : '✦ You let it go. ') + ed.name + ' fades into the snow.', idx: 0, after: 'field', enemy: b.enemyKey };
+    s.dialog = { lines: [(result === 'kill' ? '✦ Victory! ' : '✦ You let it go. ') + ed.name + ' fades into the snow.'], idx: 0, after: 'field', enemy: b.enemyKey };
     s.battle = null;
     // clear trigger so it can't re-trigger
     if (s.pendingTile) s.defeated.add(s.pendingTile);

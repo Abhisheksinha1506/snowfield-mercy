@@ -300,5 +300,17 @@ function startBattle(s, enemyKey) {
   ok(s.scene === 'dialog' || s.scene === 'gameover', 'battle resolves to dialog or gameover');
 }
 
+// post-battle dialog is one line: a single confirm returns to the field
+{
+  for (const result of ['kill', 'spare']) {
+    const s = SIM.newGame();
+    startBattle(s, 'puff');
+    SIM._internals.endBattle(s, result);
+    ok(Array.isArray(s.dialog.lines) && s.dialog.lines.length === 1, `after-battle dialog is one line (${result})`);
+    SIM.advanceDialog(s);
+    ok(s.scene === 'field' && !s.dialog, `one confirm leaves after-battle dialog (${result})`);
+  }
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
