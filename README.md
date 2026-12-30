@@ -9,7 +9,7 @@ Turn-based RPG with bullet-pattern battles in a snowy field. Fight, talk or show
 **Play it:** https://snowfield-mercy.vercel.app
 
 
-![snowfield-mercy Architecture](docs/architecture.svg)
+![Screenshot of Snowfield Mercy](docs/screenshot.jpg)
 
 ## Features
 
